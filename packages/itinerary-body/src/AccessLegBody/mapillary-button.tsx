@@ -57,14 +57,15 @@ const MapillaryButton = ({
 
   useEffect(() => {
     // useEffect only supports async actions as a child function
-    const getMapillaryId = async () => {
+    const getStreetImageryId = async () => {
       const fetchedId = await streetImagery.getImageIdForProvider[
         streetImageryProvider
       ](coords, mapillaryKey);
       if (fetchedId) setImageId(fetchedId);
     };
 
-    if (!imageId && !!(mapillaryKey || streetImageryProvider)) getMapillaryId();
+    if (!imageId && !!(mapillaryKey || streetImageryProvider))
+      getStreetImageryId();
   }, [coords]);
 
   const handleClick = () => {
