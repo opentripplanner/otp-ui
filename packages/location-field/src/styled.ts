@@ -56,7 +56,9 @@ export const MenuItemList = styled.ul.attrs({
   z-index: 1000000;
 
   /* Hide visually when the menu is closed (separate from aria-expanded for AT). */
-  ${props => !props.$menuOpen && hiddenCss}
+  &[aria-hidden="true"] {
+    ${hiddenCss}
+  }
 `;
 
 export const Input = styled.input`

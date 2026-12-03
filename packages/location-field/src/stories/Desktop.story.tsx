@@ -297,7 +297,7 @@ export const WithCustomLabel = (): JSX.Element => (
   </>
 );
 
-export const SupressNearby = (): JSX.Element => (
+export const SuppressNearby = (): JSX.Element => (
   <LocationField
     currentPosition={currentPosition}
     geocoderConfig={geocoderConfig}

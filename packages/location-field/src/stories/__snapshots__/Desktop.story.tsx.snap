@@ -55,7 +55,7 @@ exports[`LocationField/Desktop Context AutoFocusWithMultipleControls smoke-test 
         aria-label="Suggested locations"
         id="from-listbox"
         role="listbox"
-        class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+        class="styled__MenuItemList-sc-xahsq2-5 glsduS"
     >
     </ul>
   </div>
@@ -110,7 +110,7 @@ exports[`LocationField/Desktop Context Blank smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -164,7 +164,7 @@ exports[`LocationField/Desktop Context GeocoderNoResults smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -218,7 +218,7 @@ exports[`LocationField/Desktop Context GeocoderUnreachable smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -272,7 +272,7 @@ exports[`LocationField/Desktop Context HereGeocoder smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -326,7 +326,7 @@ exports[`LocationField/Desktop Context LocationUnavailable smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -387,7 +387,7 @@ exports[`LocationField/Desktop Context NoAutoFocusWithMultipleControls smoke-tes
         aria-label="Suggested locations"
         id="from-listbox"
         role="listbox"
-        class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+        class="styled__MenuItemList-sc-xahsq2-5 glsduS"
     >
     </ul>
   </div>
@@ -442,7 +442,7 @@ exports[`LocationField/Desktop Context RequiredAndInvalidState smoke-test 1`] = 
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -515,7 +515,7 @@ exports[`LocationField/Desktop Context SelectedLocation smoke-test 1`] = `
       aria-label="Suggested locations"
       id="to-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -588,7 +588,7 @@ exports[`LocationField/Desktop Context SelectedLocationCustomClear smoke-test 1`
       aria-label="Suggested locations"
       id="to-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -642,13 +642,13 @@ exports[`LocationField/Desktop Context SlowGeocoder smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
 `;
 
-exports[`LocationField/Desktop Context SupressNearby smoke-test 1`] = `
+exports[`LocationField/Desktop Context SuppressNearby smoke-test 1`] = `
 <div class="styled__InputGroup-sc-xahsq2-7 erfoji"
      role="group"
 >
@@ -742,7 +742,7 @@ exports[`LocationField/Desktop Context WithBadApiKeyHandlesBadAutocomplete smoke
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -799,7 +799,7 @@ exports[`LocationField/Desktop Context WithCustomLabel smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -853,7 +853,7 @@ exports[`LocationField/Desktop Context WithCustomResultColorsAndIcons smoke-test
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>
@@ -907,7 +907,7 @@ exports[`LocationField/Desktop Context WithCustomResultsOrder smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 cwdAZq"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
     <h2 class="styled__MenuGroupHeader-sc-xahsq2-8 iDacNN">
       Other
@@ -1240,7 +1240,7 @@ exports[`LocationField/Desktop Context WithPrefilledSearch smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 cwdAZq"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
     <h2 class="styled__MenuGroupHeader-sc-xahsq2-8 iCLOrV">
       Stations
@@ -1573,7 +1573,7 @@ exports[`LocationField/Desktop Context WithUserSettings smoke-test 1`] = `
       aria-label="Suggested locations"
       id="from-listbox"
       role="listbox"
-      class="styled__MenuItemList-sc-xahsq2-5 fdpjmo"
+      class="styled__MenuItemList-sc-xahsq2-5 glsduS"
   >
   </ul>
 </div>

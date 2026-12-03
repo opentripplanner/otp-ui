@@ -1220,7 +1220,6 @@ const LocationField = ({
       </S.HiddenContent>
       {showMenuList && (
         <ItemList
-          $menuOpen={isMenuOpen}
           aria-hidden={!isMenuOpen}
           aria-label={intl.formatMessage({
             defaultMessage: "Suggested locations",
