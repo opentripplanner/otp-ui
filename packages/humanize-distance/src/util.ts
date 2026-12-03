@@ -10,11 +10,12 @@ function roundToOneDecimalPlace(number: number): number {
 }
 
 export function getImperialParams(meters: number): DistanceParams {
-  const feet = meters * 3.28084;
+  const feet = Math.round(meters * 3.28084);
+  // Compare after rounding so that e.g. 527.9 ft shows as 0.1 miles, not 528 feet.
   return feet < 528
     ? {
         unit: "foot",
-        value: Math.round(feet)
+        value: feet
       }
     : {
         unit: "mile",
@@ -24,7 +25,8 @@ export function getImperialParams(meters: number): DistanceParams {
 
 export function getMetricParams(meters: number): DistanceParams {
   const km = meters / 1000;
-  return km > 1
+  // Compare after rounding so that e.g. 999.6 m shows as 1 km, not 1000 m.
+  return Math.round(meters) >= 1000
     ? {
         unit: "kilometer",
         value:
