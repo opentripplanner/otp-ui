@@ -296,3 +296,15 @@ export const WithCustomLabel = (): JSX.Element => (
     />
   </>
 );
+
+export const SuppressNearby = (): JSX.Element => (
+  <LocationField
+    currentPosition={currentPosition}
+    geocoderConfig={geocoderConfig}
+    getCurrentPosition={getCurrentPosition}
+    inputPlaceholder="Select from location"
+    locationType="from"
+    onLocationSelected={onLocationSelected}
+    suppressNearby
+  />
+);
