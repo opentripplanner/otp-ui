@@ -13,10 +13,17 @@ import { StoryFn } from "@storybook/react-vite";
 
 import AllVehiclesOverlay from "../__mocks__/AllVehicles";
 import ContextMenuDemo from "../__mocks__/ContextMenuDemo";
+import polygonFeature from "./mocks/polygon.json";
 
 import { withMap } from "../../../.storybook/base-map-wrapper";
 
-import BaseMap, { MarkerWithPopup, LayerWrapper, Popup, Styled } from ".";
+import BaseMap, {
+  MarkerWithPopup,
+  LayerWrapper,
+  Popup,
+  PolygonLayer,
+  Styled
+} from ".";
 
 const center: [number, number] = [45.522862, -122.667837];
 
@@ -115,6 +122,17 @@ export const maxZoom = {
 export const withSampleMarkers = () => (
   <Styled.StoryMapContainer>
     <BaseMap center={center}>{sampleMarkers}</BaseMap>{" "}
+  </Styled.StoryMapContainer>
+);
+
+export const withPolygon = () => (
+  <Styled.StoryMapContainer>
+    <BaseMap center={center}>
+      <PolygonLayer
+        feature={polygonFeature.features[0].geometry}
+        name="Example Polygon"
+      />
+    </BaseMap>
   </Styled.StoryMapContainer>
 );
 
