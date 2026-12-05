@@ -1,4 +1,4 @@
-import { getMatchingLocations } from "../utils";
+import { generateLabel, getMatchingLocations } from "../utils";
 
 const places = [
   {
@@ -46,6 +46,31 @@ describe("location-field > options", () => {
     it("matches no location when passing irrelevant text", () => {
       const match = getMatchingLocations(places, "stuff");
       expect(match.length).toBe(0);
+    });
+  });
+
+  describe("generateLabel", () => {
+    it("lists the neighbourhood before the city for addresses", () => {
+      const label = generateLabel({
+        housenumber: "123",
+        layer: "address",
+        locality: "Portland",
+        neighbourhood: "Kerns",
+        region_a: "OR",
+        street: "NE Main St"
+      });
+      expect(label.main).toBe("123 NE Main St");
+      expect(label.secondary).toBe("Kerns, Portland, OR");
+    });
+    it("skips a missing neighbourhood for addresses", () => {
+      const label = generateLabel({
+        housenumber: "123",
+        layer: "address",
+        locality: "Portland",
+        region: "Oregon",
+        street: "NE Main St"
+      });
+      expect(label.secondary).toBe("Portland, Oregon");
     });
   });
 });
