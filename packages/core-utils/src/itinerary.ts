@@ -72,11 +72,7 @@ export function getItinerarySummaryTiming(
   const firstTransitIndex = itinerary.legs.findIndex(isTransitLeg);
   if (firstTransitIndex === -1) return itinerary;
 
-  // TODO: itinerary.legs.findLast
-  const lastTransitIndex = itinerary.legs.reduce(
-    (lastIndex, leg, index) => (isTransitLeg(leg) ? index : lastIndex),
-    firstTransitIndex
-  );
+  const lastTransitIndex = itinerary.legs.findLastIndex(isTransitLeg);
   const legs = itinerary.legs.slice(firstTransitIndex, lastTransitIndex + 1);
   const startTime = new Date(legs[0].startTime).getTime();
   const endTime = legs[legs.length - 1].endTime;

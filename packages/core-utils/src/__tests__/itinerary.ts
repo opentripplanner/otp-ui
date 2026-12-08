@@ -7,6 +7,7 @@ import {
   getDisplayedStopCode,
   getElevationProfile,
   getItineraryCost,
+  getItinerarySummaryTiming,
   getLegCost,
   getLegRouteLongName,
   getLegRouteName,
@@ -65,6 +66,28 @@ describe("util > itinerary", () => {
     it("should handle null and undefined", () => {
       expect(descope(null)).toBeNull();
       expect(descope(undefined)).toBeUndefined();
+    });
+  });
+
+  describe("getItinerarySummaryTiming", () => {
+    it("keeps transfers but excludes walking before and after transit", () => {
+      expect(getItinerarySummaryTiming(tripleItinerary, true)).toEqual({
+        startTime: tripleItinerary.legs[1].startTime,
+        endTime: tripleItinerary.legs[5].endTime,
+        duration: 1860,
+        walkTime: 163,
+        legs: tripleItinerary.legs.slice(1, 6)
+      });
+    });
+
+    it("returns the full itinerary when transit-only timing is disabled", () => {
+      expect(getItinerarySummaryTiming(tripleItinerary)).toBe(tripleItinerary);
+    });
+
+    it("returns the full itinerary for trips without transit", () => {
+      expect(getItinerarySummaryTiming(bikeRentalItinerary, true)).toBe(
+        bikeRentalItinerary
+      );
     });
   });
 
