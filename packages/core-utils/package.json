@@ -3,7 +3,7 @@
   "version": "17.0.1",
   "description": "Core functionality that is shared among numerous UI components",
   "engines": {
-    "node": ">=13"
+    "node": ">=22"
   },
   "main": "lib/index.js",
   "module": "esm/index.js",
