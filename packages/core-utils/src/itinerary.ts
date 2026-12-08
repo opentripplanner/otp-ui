@@ -60,8 +60,7 @@ export function isTransitLeg(leg: Leg): boolean {
 /**
  * Timing for an itinerary summary. In transit-only mode, include everything
  * from the first boarding to the final alighting, including transfers and waits.
- * Trips without transit retain their full-journey timing. The itinerary and its
- * legs are never modified.
+ * Otherwise returns itinerary unchanged.
  */
 export function getItinerarySummaryTiming(
   itinerary: Itinerary,
