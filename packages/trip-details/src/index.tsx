@@ -45,6 +45,8 @@ export function TripDetails({
     itinerary,
     transitOnly
   );
+  // the timing helper returns the full itinerary if there are no transit legs
+  const showBoardingLabel = transitOnly && timing.legs[0]?.transitLeg === true;
 
   return (
     <S.TripDetails className={cn(className, "trip-details")}>
@@ -61,7 +63,7 @@ export function TripDetails({
         <DepartureDate
           startTime={timing.startTime}
           DepartureDetails={DepartureDetails}
-          isBoarding={transitOnly && timing.legs[0]?.transitLeg === true}
+          isBoarding={showBoardingLabel}
         />
         {showTransitTime && <TransitTime legs={itinerary.legs} />}
         <Fares
