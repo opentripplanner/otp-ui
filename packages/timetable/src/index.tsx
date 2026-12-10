@@ -56,9 +56,9 @@ interface TimetableTrip {
   /** The first stoptime of the trip, in seconds past midnight of the service
    * day. Used for sorting trips by first stop time
    */
-  firstStopTime: number;
+  firstStopTime: Date;
   gtfsId: string;
-  stops: Map<string, Stoptime[]>;
+  stops: Map<string, StopCall[]>;
   notices?: string[];
   tripHeadsign?: string;
   tripShortName?: string;
@@ -71,29 +71,41 @@ interface Route {
 interface Pattern {
   directionId: number;
   name: string;
-  tripsForDate: Trip[];
+  tripsOnServiceDate: TripOnServiceDate[];
+}
+
+interface TripOnServiceDate {
+  trip: Trip;
+  stopCalls: StopCall[];
 }
 
 interface Trip {
   blockId: string;
   gtfsId: string;
-  stoptimesForDate: Stoptime[];
   notices?: { text: string }[];
   tripHeadsign?: string;
   tripShortName?: string;
 }
 
-interface Stoptime {
-  serviceDay: number;
-  scheduledArrival: number;
-  scheduledDeparture: number;
-  pickupType: string;
-  dropoffType: string;
-  timepoint: boolean;
-  stop: Stop;
+interface StopCall {
+  schedule: Schedule;
+  stopLocation: StopLocation;
+  notices?: { text: string }[];
 }
 
-interface Stop {
+interface Schedule {
+  dropOffType: string;
+  pickupType: string;
+  time: ArrivalDepartureTime;
+}
+
+interface ArrivalDepartureTime {
+  arrival: Date;
+  departure: Date;
+  timePoint: boolean;
+}
+
+interface StopLocation {
   gtfsId: string;
   name: string;
 }
@@ -135,15 +147,15 @@ interface LeadingColumnHeader {
   name: string;
 }
 
-const determineTimepoints = (trips: Trip[]): Set<string> => {
+const determineTimepoints = (trips: TripOnServiceDate[]): Set<string> => {
   const timepoints = new Set<string>();
 
   // Timepoints are tied to stops on individual trips, so we need
   // to loop through all trip stops to find all timepoints
   trips
-    .flatMap(trip => trip.stoptimesForDate)
-    .forEach(st => {
-      if (st.timepoint) timepoints.add(st.stop.gtfsId);
+    .flatMap(trip => trip.stopCalls)
+    .forEach(sc => {
+      if (sc.schedule.time.timePoint) timepoints.add(sc.stopLocation.gtfsId);
     });
 
   return timepoints;
@@ -158,18 +170,18 @@ const determineTimepoints = (trips: Trip[]): Set<string> => {
  * @param uniqueStopIdMap The map that tracks how unique stop IDs are linked to pattern stop objects
  */
 const convertTripToUniqueStopIds = (
-  trip: Trip,
+  trip: TripOnServiceDate,
   uniqueStopIdMap: Map<string, PatternStop>
 ): string[] => {
   const patternStopIds: string[] = [];
   const stopOccurrenceCounter: Map<string, number> = new Map();
-  trip.stoptimesForDate.forEach(st => {
-    const stopId = st.stop.gtfsId;
+  trip.stopCalls.forEach(sc => {
+    const stopId = sc.stopLocation.gtfsId;
     const occurrenceIndex = stopOccurrenceCounter.get(stopId) || 0;
     stopOccurrenceCounter.set(stopId, occurrenceIndex + 1);
     const patternStop = {
       id: stopId,
-      name: st.stop.name,
+      name: sc.stopLocation.name,
       occurrenceIndex
     };
     const uniqueStopId = `${stopId}-${occurrenceIndex}`;
@@ -189,7 +201,7 @@ const convertTripToUniqueStopIds = (
  * Also returns a map that links each "unique stop ID" to the actual stop object that it represents
  */
 const createStopGraph = (
-  trips: Trip[]
+  trips: TripOnServiceDate[]
 ): [[string, string][], Set<string>[], Map<string, PatternStop>] => {
   const stopGraph: [string, string][] = [];
   const tripStopSets: Set<string>[] = [];
@@ -214,7 +226,7 @@ const createStopGraph = (
  * in a timetable row with non-chronological stoptimes, and should only be used as a last resort
  * if the topological sort fails.
  */
-const naiveSortStops = (trips: Trip[]): PatternStop[] => {
+const naiveSortStops = (trips: TripOnServiceDate[]): PatternStop[] => {
   const allStopIdsVisited = new Set<string>();
   const uniqueStopIdMap = new Map<string, PatternStop>();
   const sorted: PatternStop[] = [];
@@ -232,29 +244,28 @@ const naiveSortStops = (trips: Trip[]): PatternStop[] => {
 };
 
 const formatStoptimeForDisplay = (
-  stoptime?: Stoptime,
-  dwellStop?: boolean
+  schedule?: Schedule,
+  includeDwellStops?: boolean
 ): string | JSX.Element => {
-  if (!stoptime) return "-";
-  const arrivalTimeMs =
-    (stoptime.serviceDay + stoptime.scheduledArrival) * 1000;
+  if (!schedule) return "-";
 
-  let arrivalTime = <FormattedTime value={arrivalTimeMs} />;
+  let arrivalTime = <FormattedTime value={schedule.time.arrival} />;
   let departureTime;
 
-  if (dwellStop) {
+  const isDwellStop =
+    schedule.time.arrival.valueOf() !== schedule.time.departure.valueOf();
+
+  if (includeDwellStops && isDwellStop) {
     arrivalTime = (
       <FormattedMessage
         id="otpUi.DwellStop.arrivalTime"
         values={{ time: arrivalTime }}
       />
     );
-    const departureTimeMs =
-      (stoptime.serviceDay + stoptime.scheduledDeparture) * 1000;
     departureTime = (
       <FormattedMessage
         id="otpUi.DwellStop.departureTime"
-        values={{ time: <FormattedTime value={departureTimeMs} /> }}
+        values={{ time: <FormattedTime value={schedule.time.departure} /> }}
       />
     );
   }
@@ -262,7 +273,7 @@ const formatStoptimeForDisplay = (
   return (
     <div style={{ display: "flex", flexDirection: "column" }}>
       <div>{arrivalTime}</div>
-      {dwellStop && departureTime && <div>{departureTime}</div>}
+      {includeDwellStops && departureTime && <div>{departureTime}</div>}
     </div>
   );
 };
@@ -371,7 +382,7 @@ const TimeTable = (props: TimeTableProps): JSX.Element => {
   const [allTrips, timepointStopIds] = useMemo(() => {
     const trips = patterns
       .filter(p => p.directionId === directionId)
-      .flatMap(p => p.tripsForDate);
+      .flatMap(p => p.tripsOnServiceDate);
 
     const timepoints = determineTimepoints(trips);
 
@@ -428,16 +439,16 @@ const TimeTable = (props: TimeTableProps): JSX.Element => {
       // Sort by arrival time at common stop
       return (a: TimetableTrip, b: TimetableTrip) => {
         const timeA =
-          a.stops.get(commonStopId)?.[0].scheduledArrival || new Date();
+          a.stops.get(commonStopId)?.[0].schedule.time.arrival || new Date();
         const timeB =
-          b.stops.get(commonStopId)?.[0].scheduledArrival || new Date();
+          b.stops.get(commonStopId)?.[0].schedule.time.arrival || new Date();
         return timeA.valueOf() - timeB.valueOf();
       };
     }
     // Sort by first stop time in trip
     // TODO: add other sort methods
     return (a: TimetableTrip, b: TimetableTrip) =>
-      a.firstStopTime - b.firstStopTime;
+      a.firstStopTime.valueOf() - b.firstStopTime.valueOf();
   }, [commonStopId]);
 
   const filteredMasterStopList = useMemo(
@@ -451,20 +462,22 @@ const TimeTable = (props: TimeTableProps): JSX.Element => {
   const timetableTrips: TimetableTrip[] = useMemo<TimetableTrip[]>(() => {
     return allTrips
       .map<TimetableTrip>(t => {
-        const firstStop = t.stoptimesForDate[0];
-        const stopsMap = new Map<string, Stoptime[]>();
-        t.stoptimesForDate.forEach(st => {
-          const stopId = st.stop.gtfsId;
-          stopsMap.set(stopId, (stopsMap.get(stopId) || []).concat(st));
+        const firstStop = t.stopCalls[0];
+        const stopsMap = new Map<string, StopCall[]>();
+        t.stopCalls.forEach(sc => {
+          const stopId = sc.stopLocation.gtfsId;
+          stopsMap.set(stopId, (stopsMap.get(stopId) || []).concat(sc));
         });
         return {
-          blockId: t.blockId,
-          firstStopTime: firstStop.serviceDay + firstStop.scheduledArrival,
-          gtfsId: t.gtfsId,
-          notices: t.notices?.length ? t.notices.map(n => n.text) : undefined,
+          blockId: t.trip.blockId,
+          firstStopTime: firstStop.schedule.time.arrival,
+          gtfsId: t.trip.gtfsId,
+          notices: t.trip.notices?.length
+            ? t.trip.notices.map(n => n.text)
+            : undefined,
           stops: stopsMap,
-          tripHeadsign: t.tripHeadsign,
-          tripShortName: t.tripShortName
+          tripHeadsign: t.trip.tripHeadsign,
+          tripShortName: t.trip.tripShortName
         };
       })
       .sort(comparator);
@@ -503,17 +516,16 @@ const TimeTable = (props: TimeTableProps): JSX.Element => {
           );
 
           filteredMasterStopList.forEach(stop => {
-            const stoptimes = t.stops.get(stop.id);
+            const stopCalls = t.stops.get(stop.id);
             // If this stop is visited multiple times in this trip, grab
             // the relevant stoptime value for this occurrence
-            const stoptime = stoptimes?.[stop.occurrenceIndex];
-            const dwellStop =
-              includeDwellStops &&
-              stoptime &&
-              stoptime.scheduledArrival !== stoptime.scheduledDeparture;
+            const stopCall = stopCalls?.[stop.occurrenceIndex];
             rowValues.push({
               closed: closedStops?.has(stop.id) || false,
-              value: formatStoptimeForDisplay(stoptime, dwellStop)
+              value: formatStoptimeForDisplay(
+                stopCall?.schedule,
+                includeDwellStops
+              )
             });
           });
 
