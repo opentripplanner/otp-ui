@@ -75,7 +75,7 @@ This repo utilizes the [Storyshot](https://storybook.js.org/docs/react/workflows
 
 For a package change, run `pnpm changeset` and commit the generated file with your PR. Choose a patch for bug fixes, a minor for backward-compatible features, or a major for breaking changes. Write a short note for package consumers. If a package change requires no release, run `pnpm changeset add --empty`.
 
-After changes merge into `master` and CI passes, Changesets opens or updates the version PR with the proposed package versions and changelogs. Review direct and dependent package bumps together.
+After changes merge into `master` and CI passes, Changesets opens or updates the version PR with the proposed package versions and changelogs. When a package has internal dependents, those dependents will automatically receive a patch bump when their dependency is versioned. If a dependent package's API changes, you can declare its version bump explicitly in the changeset file. Use `pnpm changeset:status --verbose` to see the full release plan.
 
 Merging the version PR publishes the packages to npm after CI passes on `master`.
 
