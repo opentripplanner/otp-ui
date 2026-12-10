@@ -11,14 +11,14 @@ exports[`Timetable Default smoke-test 1`] = `
       >
         <div class="src__InvisibleText-sc-1glc48y-5 bVUHvX">
         </div>
-        Pleasant Ave &amp; 50th St / Busch Terrace
+        Nicollet Ave S &amp; 46th St E
       </th>
       <th class="src__TH-sc-1glc48y-2 gKSIbz timetable-th"
           scope="col"
       >
         <div class="src__InvisibleText-sc-1glc48y-5 bVUHvX">
         </div>
-        Nicollet Ave S &amp; 46th St E
+        Pleasant Ave &amp; 50th St / Busch Terrace
       </th>
       <th class="src__TH-sc-1glc48y-2 gKSIbz timetable-th"
           scope="col"
@@ -53,7 +53,7 @@ exports[`Timetable Default smoke-test 1`] = `
       >
         <div class="src__InvisibleText-sc-1glc48y-5 bVUHvX">
         </div>
-        Nicollet Mall &amp; Alice Rainville Pl
+        Nicollet Ave S &amp; 14th St / Grant St E
       </th>
       <th class="src__TH-sc-1glc48y-2 gKSIbz timetable-th"
           scope="col"
@@ -102,14 +102,103 @@ exports[`Timetable Default smoke-test 1`] = `
   <tbody class="src__TBody-sc-1glc48y-1 bZEJyp timetable-tbody">
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:26 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
         -
       </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:28 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:32 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:37 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:42 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:46 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:50 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            3:04 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            3:07 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            3:15 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            3:18 AM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            3:28 AM
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
         <div style="display: flex; flex-direction: column;">
           <div>
             3:00 AM
           </div>
         </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
         <div style="display: flex; flex-direction: column;">
@@ -191,14 +280,281 @@ exports[`Timetable Default smoke-test 1`] = `
     </tr>
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:18 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:30 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:35 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:40 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:46 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:51 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:57 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:02 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:06 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:17 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:20 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:32 PM
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:26 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:38 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:43 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:49 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:55 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:00 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:06 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:11 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:15 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:26 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:29 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:41 PM
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:43 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:53 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            1:58 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:04 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:10 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:15 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:22 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:27 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:32 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:43 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:46 PM
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div style="display: flex; flex-direction: column;">
+          <div>
+            2:58 PM
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
         <div style="display: flex; flex-direction: column;">
           <div>
             1:10 PM
           </div>
         </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        -
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
         <div style="display: flex; flex-direction: column;">
@@ -244,95 +600,6 @@ exports[`Timetable Default smoke-test 1`] = `
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
         -
-      </td>
-    </tr>
-    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        -
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            10:37 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            10:39 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            10:43 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            10:47 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            10:52 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            10:56 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            11:00 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            11:13 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            11:15 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            11:23 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            11:26 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            11:36 PM
-          </div>
-        </div>
       </td>
     </tr>
   </tbody>
