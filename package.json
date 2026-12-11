@@ -258,7 +258,7 @@
   "husky": {
     "hooks": {
       "pre-commit": "lint-staged",
-      "pre-push": "pnpm check-eslint-config && pnpm lint"
+      "pre-push": "sh scripts/check-changeset.sh && pnpm check-eslint-config && pnpm lint"
     }
   },
   "lint-staged": {
