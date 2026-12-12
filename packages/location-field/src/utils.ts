@@ -20,7 +20,7 @@ const layerDisplayMap = {
       // if the housenumber is available, combining that with the street can
       // avoid duplicates which might be present in the name
       main: housenumber ? `${housenumber} ${street}` : name,
-      secondary: [locality, neighbourhood, state || region]
+      secondary: [neighbourhood, locality, state || region]
         .filter(item => !!item)
         .join(", ")
     };
