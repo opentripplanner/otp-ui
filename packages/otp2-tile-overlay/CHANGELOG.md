@@ -1,5 +1,12 @@
 # @opentripplanner/otp2-tile-overlay
 
+## 5.3.2
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @opentripplanner/map-popup@8.2.1
+
 ## 5.3.1
 
 ### Patch Changes
