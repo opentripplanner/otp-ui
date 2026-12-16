@@ -1,5 +1,12 @@
 # @opentripplanner/stops-overlay
 
+## 8.2.2
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @opentripplanner/map-popup@8.2.1
+
 ## 8.2.1
 
 ### Patch Changes
