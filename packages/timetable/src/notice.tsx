@@ -22,11 +22,12 @@ const NoticeContent = styled.div`
   text-align: left;
   text-wrap: wrap;
   transform: translateX(25px) translateY(-80%);
-  max-width: 600px;
+  width: 600px;
 `;
 
 const NoticeContainer = styled.div`
   display: flex;
+  position: relative;
 `;
 
 const CloseIcon = styled.button`
