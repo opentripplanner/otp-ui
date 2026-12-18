@@ -1,5 +1,11 @@
 # @opentripplanner/timetable
 
+## 3.0.1
+
+### Patch Changes
+
+- [#1033](https://github.com/opentripplanner/otp-ui/pull/1033) [`63e31fd`](https://github.com/opentripplanner/otp-ui/commit/63e31fd248d8fd09f6134f7a15c94359cc67e451) Thanks [@alec-georgoff](https://github.com/alec-georgoff)! - Fix positioning of notice component
+
 ## 3.0.0
 
 ### Major Changes
