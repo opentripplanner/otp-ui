@@ -22,11 +22,14 @@ const NoticeContent = styled.div`
   text-align: left;
   text-wrap: wrap;
   transform: translateX(25px) translateY(-80%);
-  max-width: 600px;
+  width: 600px;
 `;
+// TODO: evaluate whether fixed width for notice content above will work well on smaller
+// screens once timetable is supported everywhere
 
 const NoticeContainer = styled.div`
   display: flex;
+  position: relative;
 `;
 
 const CloseIcon = styled.button`
