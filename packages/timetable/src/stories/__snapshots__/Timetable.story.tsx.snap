@@ -102,9 +102,11 @@ exports[`Timetable Default smoke-test 1`] = `
   <tbody class="src__TBody-sc-1glc48y-1 bZEJyp timetable-tbody">
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:26 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:26 AM
+            </div>
           </div>
         </div>
       </td>
@@ -112,88 +114,112 @@ exports[`Timetable Default smoke-test 1`] = `
         -
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:28 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:28 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:32 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:32 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:37 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:37 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:42 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:42 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:46 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:46 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:50 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:50 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:04 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:04 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:07 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:07 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:15 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:15 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:18 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:18 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:28 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:28 AM
+            </div>
           </div>
         </div>
       </td>
     </tr>
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:00 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:00 AM
+            </div>
           </div>
         </div>
       </td>
@@ -201,168 +227,101 @@ exports[`Timetable Default smoke-test 1`] = `
         -
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:02 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:02 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:06 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:06 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:11 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:11 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:16 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:16 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:20 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:20 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:24 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:24 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:28 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:28 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:31 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:31 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:39 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:39 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:42 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:42 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            3:52 AM
-          </div>
-        </div>
-      </td>
-    </tr>
-    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        -
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:18 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:30 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:35 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:40 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:46 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:51 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:57 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:02 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:06 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:17 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:20 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:32 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              3:52 AM
+            </div>
           </div>
         </div>
       </td>
@@ -372,175 +331,110 @@ exports[`Timetable Default smoke-test 1`] = `
         -
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:26 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:18 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:38 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:30 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:43 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:35 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:49 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:40 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:55 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:46 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:00 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:51 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:06 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:57 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:11 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:02 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:15 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:06 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:26 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:17 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:29 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:20 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:41 PM
-          </div>
-        </div>
-      </td>
-    </tr>
-    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        -
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:43 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:53 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:58 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:04 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:10 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:15 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:22 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:27 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:32 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:43 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:46 PM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            2:58 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:32 PM
+            </div>
           </div>
         </div>
       </td>
@@ -550,30 +444,264 @@ exports[`Timetable Default smoke-test 1`] = `
         -
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:10 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:26 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:26 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:38 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:31 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:43 PM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            1:36 PM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:49 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:55 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:00 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:06 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:11 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:15 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:26 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:29 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:41 PM
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:43 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:53 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:58 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:04 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:10 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:15 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:22 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:27 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:32 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:43 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:46 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              2:58 PM
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        -
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:10 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:26 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:31 PM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              1:36 PM
+            </div>
           </div>
         </div>
       </td>
@@ -659,176 +787,224 @@ exports[`Timetable LoopRoute smoke-test 1`] = `
   <tbody class="src__TBody-sc-1glc48y-1 bZEJyp timetable-tbody">
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:07 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:07 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:11 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:11 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:14 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:14 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:17 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:17 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:20 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:20 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:26 AM
-          </div>
-        </div>
-      </td>
-    </tr>
-    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:37 AM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:41 AM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:44 AM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:47 AM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:50 AM
-          </div>
-        </div>
-      </td>
-      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            4:56 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:26 AM
+            </div>
           </div>
         </div>
       </td>
     </tr>
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:07 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:37 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:11 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:41 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:14 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:44 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:17 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:47 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:20 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:50 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:26 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              4:56 AM
+            </div>
           </div>
         </div>
       </td>
     </tr>
     <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:37 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:07 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:41 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:11 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:44 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:14 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:47 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:17 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:50 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:20 AM
+            </div>
           </div>
         </div>
       </td>
       <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
-        <div style="display: flex; flex-direction: column;">
-          <div>
-            5:56 AM
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:26 AM
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+    <tr class="src__TR-sc-1glc48y-3 kosclq timetable-tr">
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:37 AM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:41 AM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:44 AM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:47 AM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:50 AM
+            </div>
+          </div>
+        </div>
+      </td>
+      <td class="src__TD-sc-1glc48y-4 jGGfBz timetable-td">
+        <div class="src__StopTimeDisplayContainer-sc-1glc48y-7 dPBlIF">
+          <div class="src__ArrivalDepartureTimeContainer-sc-1glc48y-6 emceqx">
+            <div>
+              5:56 AM
+            </div>
           </div>
         </div>
       </td>
