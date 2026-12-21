@@ -152,7 +152,8 @@ export function getPlaceName(
   // Other times, it can be a name with relevant information for the user.
   // Here we detect if the name is just a UUID and generate a better name.
   // It is also possible to configure station name overrides in the config using overridePlaceNames.
-  const network = place.networks?.[0] || place?.rentalVehicle?.network;
+  const network =
+    place.networks?.[0] || place?.rentalVehicle?.rentalNetwork?.networkId;
   const company = network && getCompanyForNetwork(network, companies);
   if (
     intl &&
