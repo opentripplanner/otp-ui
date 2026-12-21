@@ -300,7 +300,7 @@ export function getCompanyFromLeg(leg?: Leg): string | null {
     return firstNetwork;
   }
   if (from.rentalVehicle) {
-    return from.rentalVehicle.network;
+    return from.rentalVehicle.rentalNetwork.networkId;
   }
   if (from.vehicleRentalStation?.rentalNetwork) {
     return from.vehicleRentalStation.rentalNetwork.networkId;

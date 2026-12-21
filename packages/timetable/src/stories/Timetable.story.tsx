@@ -18,8 +18,8 @@ const meta = {
             options: ["Grand St NE & 29th Ave NE (Direction: 1)", "46th St & I-35W (Direction: 0)"],
             control: "check",
             mapping: {
-                "Grand St NE & 29th Ave NE (Direction: 1)": "2:14634",
-                "46th St & I-35W (Direction: 0)": "2:53545"
+                "Grand St NE & 29th Ave NE (Direction: 1)": "MT:14634",
+                "46th St & I-35W (Direction: 0)": "MT:53545"
             }
         },
         directionId: {

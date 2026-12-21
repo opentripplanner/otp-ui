@@ -180,12 +180,17 @@ const FaresV2Table = ({
 
       // Only consider alternateFareProducts if current product is dependent
       const dependentAlternateFareProducts =
+        // Only consider non-transfer fare products as alternative fare products.
         isDependent && alternateFareProducts;
 
       // Calculate pre-tranfer amount either via alternate fare or fare-id matching (price.originalAmount)
       const originalAmount =
         dependentAlternateFareProducts?.[0]?.price.amount - legPrice?.amount ||
         appliedFareProduct?.price.amount - legPrice?.amount;
+
+      const isTransfer =
+        isDependent ||
+        (!Number.isNaN(originalAmount) && originalAmount > 0 && index > 0);
 
       const newCell = (
         <>
@@ -212,9 +217,7 @@ const FaresV2Table = ({
           <td
             style={{ textAlign: legPrice ? "right" : "center" }}
             title={
-              !Number.isNaN(originalAmount) &&
-              originalAmount > 0 &&
-              index > 0 &&
+              isTransfer &&
               intl.formatMessage(
                 {
                   description:
@@ -231,9 +234,7 @@ const FaresV2Table = ({
               )
             }
           >
-            {!Number.isNaN(originalAmount) &&
-              originalAmount > 0 &&
-              index > 0 && <TransferIcon size={16} />}
+            {isTransfer && <TransferIcon size={16} />}
             {/* Leg Price will always be defined if the fare product has a price */}
             {legPrice
               ? renderFare(legPrice?.currency?.code, legPrice?.amount)

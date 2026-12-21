@@ -6,7 +6,8 @@
     "outDir": "./lib",
     "rootDir": "./src",
     "target": "ES2015",
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "strict": true
   },
 
   "include": ["src/**/*"],

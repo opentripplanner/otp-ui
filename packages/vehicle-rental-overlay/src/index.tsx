@@ -191,6 +191,7 @@ const VehicleRentalOverlay = ({
         geometry: { type: "Point", coordinates: [entity.lon, entity.lat] },
         properties: {
           ...entity,
+          // TODO: this may no longer be needed
           networks: entity?.rentalNetwork?.networkId,
           "stroke-width": entityIsStation(entity) ? 1 : 2,
           color: getColorForEntity(entity)
