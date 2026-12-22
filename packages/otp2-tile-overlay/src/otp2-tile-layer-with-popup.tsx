@@ -347,7 +347,7 @@ const OTP2TileLayerWithPopup = ({
             // @ts-expect-error More type tightening needed.
             entity={{
               ...clickedEntity,
-              // @ts-expect-error More type tightening needed.
+              // @ts-expect-error More type tightening needed
               id: clickedEntity?.id || clickedEntity?.gtfsId
             }}
             feeds={feeds}
