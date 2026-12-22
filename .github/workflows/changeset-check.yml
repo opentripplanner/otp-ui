@@ -4,17 +4,18 @@ on:
   pull_request:
     branches:
       - master
+      - next
 
 permissions:
   contents: read
 
 jobs:
   changeset-status:
-    # The version PR consumes changesets and is covered by Node.js CI.
+    # The bot version PR is covered by Node.js CI on each release branch.
     if: >-
       github.event.pull_request.user.login != 'github-actions[bot]' ||
       github.event.pull_request.head.repo.full_name != github.repository ||
-      github.head_ref != 'changeset-release/master'
+      github.head_ref != format('changeset-release/{0}', github.base_ref)
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4

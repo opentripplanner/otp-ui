@@ -79,6 +79,12 @@ After changes merge into `master` and CI passes, Changesets opens or updates the
 
 Merging the version PR publishes the packages to npm after CI passes on `master`.
 
+### Prereleases
+
+To test a change before a stable release, open a PR from the feature branch into `next` with a normal changeset. After CI passes, merge the `changeset-release/next` version PR into `next` to publish the affected packages under the `next` npm tag (for example, `pnpm add @opentripplanner/core-utils@next`).
+
+Keep `.changeset/pre.json` on `next`. For a stable release, merge the original feature branch and its changeset into `master`, not the `next` branch.
+
 ## Local Testing
 
 Internal package dependencies are referenced using the `workspace` [protocol provided by pnpm](https://pnpm.io/workspaces). This allows us to depend on our internal packages without keeping versions up to date, but these versions must be replaced with the actual version numbers prior to release. pnpm handles this when publishing automatically. However, if you wish to rely on an otp-ui package in a local filesystem project using the `file` protocol, you need to use `pnpm pack` to create a tarball of the package, then reference that tarball in the other project's package.json.
