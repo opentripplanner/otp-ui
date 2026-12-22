@@ -17,13 +17,18 @@ export function humanizeDistanceStringImperial(
       unitDisplay: abbreviate ? "short" : "long"
     });
   }
+  const isSingular = value === 1;
   const unitIfNoIntl =
     unit === "foot"
       ? abbreviate
         ? "ft"
+        : isSingular
+        ? "foot"
         : "feet"
       : abbreviate
       ? "mi"
+      : isSingular
+      ? "mile"
       : "miles";
   return `${value} ${unitIfNoIntl}`;
 }
