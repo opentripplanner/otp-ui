@@ -13,6 +13,7 @@ import {
 import { useIntl } from "react-intl";
 
 import MarkerWithPopup from "./MarkerWithPopup";
+import PolygonLayer from "./PolygonLayer";
 import generateMapControlTranslations from "./mapControlLocale";
 import * as Styled from "./styled";
 import * as util from "./util";
@@ -273,4 +274,4 @@ const LayerWrapper = (props: LayerProps): JSX.Element => {
 
 export const Popup = Styled.Popup;
 
-export { LayerWrapper, MarkerWithPopup, Styled, util };
+export { LayerWrapper, MarkerWithPopup, PolygonLayer, Styled, util };
