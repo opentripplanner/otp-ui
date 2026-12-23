@@ -91,3 +91,4 @@ jobs:
           commit: "chore: version packages"
           title: "chore: version packages"
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          commitMode: "github-api"
