@@ -15,6 +15,8 @@ See:
 
 ## Getting Started
 
+Use Node.js 24 or later and the version of pnpm specified in `package.json`.
+
 ```bash
  git checkout https://github.com/opentripplanner/otp-ui.git
  pnpm install
