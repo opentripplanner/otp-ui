@@ -1,5 +1,11 @@
 # @opentripplanner/timetable
 
+## 3.1.0
+
+### Minor Changes
+
+- [#1034](https://github.com/opentripplanner/otp-ui/pull/1034) [`3bcd1d0`](https://github.com/opentripplanner/otp-ui/commit/3bcd1d08dd715f00784f442928f2718d9e490aee) Thanks [@alec-georgoff](https://github.com/alec-georgoff)! - Add support for displaying stop-level notices
+
 ## 3.0.1
 
 ### Patch Changes
