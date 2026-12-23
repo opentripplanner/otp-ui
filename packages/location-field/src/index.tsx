@@ -1000,7 +1000,7 @@ const LocationField = ({
   let optionTitle;
   let positionUnavailable;
 
-  if (currentPosition?.coords && !currentPosition.error) {
+  if (currentPosition && !currentPosition.error) {
     // current position detected successfully
     locationSelected = useCurrentLocation;
     optionIcon = currentPositionIcon;
@@ -1021,7 +1021,7 @@ const LocationField = ({
       ? undefined
       : typeof currentPosition.error === "string"
       ? currentPosition.error
-      : currentPosition.error.message;
+      : currentPosition.error?.message;
 
     optionTitle = addInParentheses(intl, locationUnavailableText, errorText);
     positionUnavailable = true;

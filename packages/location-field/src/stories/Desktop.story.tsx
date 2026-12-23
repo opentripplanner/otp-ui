@@ -308,3 +308,17 @@ export const SuppressNearby = (): JSX.Element => (
     suppressNearby
   />
 );
+
+// Regression: a position object with no coords and no error, like the
+// initial redux state before geolocation runs. In 4.2.2 this crashed
+// reading `error.message` on null.
+export const PositionWithoutCoords = (): JSX.Element => (
+  <LocationField
+    currentPosition={{ coords: null, error: null, fetching: false }}
+    geocoderConfig={geocoderConfig}
+    getCurrentPosition={getCurrentPosition}
+    inputPlaceholder="Select from location"
+    locationType="from"
+    onLocationSelected={onLocationSelected}
+  />
+);
