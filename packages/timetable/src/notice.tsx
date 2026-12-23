@@ -18,6 +18,7 @@ const NoticeContent = styled.div`
   border-radius: 10px;
   display: flex;
   flex-direction: row;
+  justify-content: space-between;
   position: absolute;
   text-align: left;
   text-wrap: wrap;

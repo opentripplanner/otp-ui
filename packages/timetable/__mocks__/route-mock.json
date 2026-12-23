@@ -5326,7 +5326,9 @@
                       "timePoint": true
                     }
                   },
-                  "notices": []
+                  "notices": [
+                    { "text": "This is a notice for a particular stop call." }
+                  ]
                 },
                 {
                   "stopLocation": {

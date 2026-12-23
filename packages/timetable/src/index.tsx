@@ -43,6 +43,17 @@ const InvisibleText = styled.div`
   width: 0;
 `;
 
+const ArrivalDepartureTimeContainer = styled.div`
+  display: flex;
+  flex-direction: column;
+`;
+
+const StopTimeDisplayContainer = styled.div`
+  align-items: center;
+  display: flex;
+  justify-content: center;
+`;
+
 interface PatternStop {
   id: string;
   name: string;
@@ -245,7 +256,8 @@ const naiveSortStops = (trips: TripOnServiceDate[]): PatternStop[] => {
 
 const formatStoptimeForDisplay = (
   schedule?: Schedule,
-  includeDwellStops?: boolean
+  includeDwellStops?: boolean,
+  notices?: string[]
 ): string | JSX.Element => {
   if (!schedule) return "-";
 
@@ -271,10 +283,13 @@ const formatStoptimeForDisplay = (
   }
 
   return (
-    <div style={{ display: "flex", flexDirection: "column" }}>
-      <div>{arrivalTime}</div>
-      {includeDwellStops && departureTime && <div>{departureTime}</div>}
-    </div>
+    <StopTimeDisplayContainer>
+      <ArrivalDepartureTimeContainer>
+        <div>{arrivalTime}</div>
+        {includeDwellStops && departureTime && <div>{departureTime}</div>}
+      </ArrivalDepartureTimeContainer>
+      {notices?.length ? <Notice content={notices} /> : null}
+    </StopTimeDisplayContainer>
   );
 };
 
@@ -364,6 +379,8 @@ interface TimeTableProps {
    * values for `arrival_time` and `departure_time`
    */
   includeDwellStops?: boolean;
+  /** Whether to show indicators and popups for stop-level notices */
+  stopLevelNotices?: boolean;
 }
 
 const TimeTable = (props: TimeTableProps): JSX.Element => {
@@ -374,6 +391,7 @@ const TimeTable = (props: TimeTableProps): JSX.Element => {
     errorOnStopSorting,
     includeDwellStops,
     route,
+    stopLevelNotices,
     timepointsOnly
   } = props;
 
@@ -524,7 +542,10 @@ const TimeTable = (props: TimeTableProps): JSX.Element => {
               closed: closedStops?.has(stop.id) || false,
               value: formatStoptimeForDisplay(
                 stopCall?.schedule,
-                includeDwellStops
+                includeDwellStops,
+                stopLevelNotices
+                  ? stopCall?.notices?.map(n => n.text)
+                  : undefined
               )
             });
           });
