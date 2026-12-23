@@ -5327,7 +5327,7 @@
                     }
                   },
                   "notices": [
-                    { "text": "This is a trip segment notice" }
+                    { "text": "This is a notice for a particular stop call." }
                   ]
                 },
                 {
